@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade · BarbTech</title>
+<meta name="description" content="Política de privacidade do aplicativo BarbTech, conforme a Lei Geral de Proteção de Dados (Lei 13.709/2018).">
+<style>
+  :root{
+    --bg:#ffffff; --surface:#f6f5f2; --text:#1f1d1a; --muted:#5d5a54;
+    --accent:#8a6a1f; --line:#e3e0d8;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#15140f; --surface:#1e1c16; --text:#f1eee6; --muted:#b4afa3; --accent:#d4ac4a; --line:#322f26; }
+  }
+  *{ box-sizing:border-box; }
+  html{ -webkit-text-size-adjust:100%; }
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  }
+  .wrap{ max-width:760px; margin:0 auto; padding:32px 20px 64px; }
+  header{ border-bottom:1px solid var(--line); padding-bottom:20px; margin-bottom:8px; }
+  .brand{ font-weight:700; letter-spacing:.08em; text-transform:uppercase; font-size:13px; color:var(--accent); }
+  h1{ font-size:30px; line-height:1.2; margin:8px 0 6px; }
+  h2{ font-size:20px; margin:36px 0 8px; }
+  p,li{ color:var(--text); }
+  p{ margin:10px 0; }
+  ul{ padding-left:22px; margin:10px 0; }
+  li{ margin:6px 0; }
+  .meta{ color:var(--muted); font-size:14px; margin:0; }
+  .box{ background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:14px 16px; margin:14px 0; }
+  a{ color:var(--accent); }
+  table{ width:100%; border-collapse:collapse; margin:12px 0; font-size:15px; }
+  .scroll{ overflow-x:auto; }
+  th,td{ text-align:left; vertical-align:top; padding:9px 10px; border-bottom:1px solid var(--line); }
+  th{ font-size:13px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); }
+  footer{ margin-top:40px; padding-top:16px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="brand">BarbTech</div>
+  <h1>Política de Privacidade</h1>
+  <p class="meta">Última atualização: 24 de novembro de 2026 · conforme a Lei Geral de Proteção de Dados (Lei 13.709/2018)</p>
+</header>
+
+<h2>1. Quem trata os seus dados</h2>
+<p>O BarbTech é um aplicativo de agendamento entre clientes e profissionais de barbearia. A equipe responsável pelo projeto atua como controladora dos dados pessoais tratados no aplicativo.</p>
+<div class="box"><b>Contato do responsável pelos dados:</b> <a href="mailto:barbtechapp@gmail.com">barbtechapp@gmail.com</a></div>
+
+<h2>2. Quais dados coletamos</h2>
+<ul>
+  <li><b>Conta:</b> e-mail e senha. A senha é guardada de forma protegida pelo Firebase Authentication e nós nunca a vemos. Também é possível entrar com a conta Google.</li>
+  <li><b>Cadastro:</b> nome, telefone, estado, CPF ou CNPJ, endereço, CEP e cidade, além de foto e banner (opcionais).</li>
+  <li><b>Condição do cliente</b> (por exemplo, uma alergia): dado opcional, compartilhado com o profissional somente se você consentir.</li>
+  <li><b>Localização aproximada:</b> calculada a partir do CEP informado, nunca pelo GPS. Para profissionais, a posição pública é arredondada (cerca de 1 km) e o endereço completo permanece privado.</li>
+  <li><b>Uso do aplicativo:</b> agendamentos, serviços, notificações, identificador do aparelho para envio de avisos e registros de segurança (tentativas de login e eventos importantes da conta).</li>
+  <li><b>Assinatura (profissionais):</b> situação da assinatura e dos pagamentos, e o e-mail usado no Mercado Pago, para liberar o plano. Os dados do cartão são tratados pelo Mercado Pago e não chegam até nós.</li>
+</ul>
+
+<h2>3. Para que usamos os dados e em que base legal</h2>
+<ul>
+  <li>Executar o agendamento e o atendimento que você pediu (execução de contrato).</li>
+  <li>Mostrar quem atende perto de você e calcular distâncias (consentimento, que pode ser retirado a qualquer momento).</li>
+  <li>Proteger a sua conta: bloqueio de tentativas, recuperação por código e registro de ações importantes (prevenção a fraudes e segurança).</li>
+  <li>Avisar você sobre os seus horários e, se você ativar, enviar avisos no celular.</li>
+  <li>Liberar e cobrar o plano dos profissionais (execução de contrato).</li>
+</ul>
+
+<h2>4. Com quem compartilhamos</h2>
+<div class="scroll">
+<table>
+  <thead><tr><th>Quem</th><th>O que recebe</th><th>Para quê</th></tr></thead>
+  <tbody>
+    <tr><td>Profissional escolhido por você</td><td>Nome e telefone. Endereço e condição somente em atendimento em casa e conforme o seu consentimento.</td><td>Realizar o atendimento</td></tr>
+    <tr><td>Google Firebase</td><td>Dados da conta, do cadastro e dos agendamentos; identificador do aparelho</td><td>Autenticação, banco de dados e avisos no celular (operador)</td></tr>
+    <tr><td>Serviço de segurança do BarbTech (servidor próprio)</td><td>E-mail, registros de segurança, situação da assinatura</td><td>Bloqueio de tentativas, segundo fator, assinatura</td></tr>
+    <tr><td>Mercado Pago</td><td>E-mail da conta e identificador do profissional, no pagamento da assinatura</td><td>Cobrança do plano dos profissionais</td></tr>
+    <tr><td>BrasilAPI, ViaCEP e OpenStreetMap</td><td>Apenas o CEP e a cidade</td><td>Validar o CEP e achar a posição aproximada</td></tr>
+    <tr><td>OpenAI (assistente virtual)</td><td>O texto da conversa e a lista dos seus agendamentos, somente quando você usa o assistente. Não enviamos CPF, telefone nem endereço.</td><td>Responder às suas perguntas no assistente</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Não vendemos os seus dados e não os usamos para publicidade.</p>
+
+<h2>5. Por quanto tempo guardamos</h2>
+<p>Enquanto a sua conta existir. Ao excluir a conta, apagamos o perfil, o endereço, as imagens, o consentimento e os dispositivos.</p>
+<ul>
+  <li>Registros de agendamentos já realizados podem permanecer no histórico do profissional.</li>
+  <li>Os registros de segurança não mostram o seu e-mail de forma legível e são guardados só pelo tempo necessário.</li>
+  <li>As cópias de segurança são apagadas em até 14 dias.</li>
+  <li>Para profissionais, guardamos também, mesmo depois da exclusão da conta, uma impressão digital irreversível (hash) do e-mail e do CPF ou CNPJ, apenas para impedir que o período de teste gratuito seja renovado repetidamente (prevenção a fraudes, LGPD, art. 7º, IX e art. 10).</li>
+</ul>
+
+<h2>6. Como protegemos</h2>
+<p>Comunicação criptografada (HTTPS), regras de acesso por usuário no banco de dados, dados pessoais como CPF e endereço visíveis somente para você, senha forte obrigatória, bloqueio depois de várias senhas erradas, código de recuperação (guardamos apenas uma versão embaralhada dele, nunca o código em si), saída automática do aplicativo depois de um tempo parado e registro das ações importantes da conta.</p>
+
+<h2>7. Seus direitos</h2>
+<p>Você pode, a qualquer momento: confirmar o tratamento e acessar seus dados, corrigi-los no perfil, baixar uma cópia, retirar consentimentos e excluir a conta. Tudo isso está no aplicativo, em <b>Perfil → Segurança e privacidade</b>. Você também pode falar com o responsável pelo e-mail indicado acima.</p>
+
+<h2>8. Como excluir a sua conta e os seus dados</h2>
+<ul>
+  <li><b>Pelo aplicativo:</b> abra Perfil → Segurança e privacidade → Excluir conta e confirme.</li>
+  <li><b>Sem acesso ao aplicativo:</b> envie um e-mail para <a href="mailto:barbtechapp@gmail.com">barbtechapp@gmail.com</a>, a partir do e-mail cadastrado, pedindo a exclusão. Responderemos o pedido em prazo razoável.</li>
+</ul>
+<p>Os dados apagados e os que permanecem estão descritos na seção 5.</p>
+
+<h2>9. Crianças e adolescentes</h2>
+<p>O aplicativo é destinado a maiores de 18 anos. Menores devem usá-lo com o consentimento de um responsável.</p>
+
+<h2>10. Mudanças nesta política</h2>
+<p>Quando mudarmos esta política, atualizaremos a data no topo desta página e pediremos o seu aceite novamente no próximo acesso ao aplicativo.</p>
+
+<footer>BarbTech · Dúvidas sobre privacidade: <a href="mailto:barbtechapp@gmail.com">barbtechapp@gmail.com</a></footer>
+
+</div>
+</body>
+</html>
